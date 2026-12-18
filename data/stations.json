@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "source": "광주교통공사 도시철도 1호선 역 정보 및 OpenStreetMap / WGS84 대표 좌표",
+    "asOf": "2026-12-18",
+    "lineName": "광주 도시철도 1호선",
+    "lineNameEn": "Gwangju Metro Line 1",
+    "lineColor": "#009688",
+    "note": "역번호는 녹동/소태(동쪽)→평동(서쪽) 기준(104~117). 본 데이터는 지리적 서→동 순서(광주송정역→문화전당)로 정렬되어 있습니다."
+  },
+  "stations": [
+    {
+      "id": "station-songjeong",
+      "placeId": "subway-songjeong",
+      "stationCode": "117",
+      "name": "광주송정역",
+      "officialName": "광주송정역",
+      "nameEn": "Gwangju Songjeong Station",
+      "orderWestToEast": 1,
+      "lat": 35.137569,
+      "lng": 126.791506,
+      "recommendedScenarioId": "subway-03",
+      "descriptionKo": "KTX 기차와 지하철 1호선이 만나는 광주의 관문이에요.",
+      "descriptionEn": "Gateway to Gwangju where KTX trains and Metro Line 1 meet.",
+      "source": "광주교통공사 도시철도 1호선 역 정보 / WGS84 대표 좌표",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "station-sangmu",
+      "placeId": "subway-sangmu",
+      "stationCode": "113",
+      "name": "상무",
+      "officialName": "상무역",
+      "nameEn": "Sangmu Station",
+      "orderWestToEast": 2,
+      "lat": 35.146678,
+      "lng": 126.848514,
+      "recommendedScenarioId": "subway-02",
+      "descriptionKo": "광주 시청과 상무지구가 가까운 중심 역이에요.",
+      "descriptionEn": "A central station near Gwangju City Hall and Sangmu District.",
+      "source": "광주교통공사 도시철도 1호선 역 정보 / WGS84 대표 좌표",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "station-yangdong",
+      "placeId": "subway-yangdong",
+      "stationCode": "107",
+      "name": "양동시장",
+      "officialName": "양동시장역",
+      "nameEn": "Yangdong Market Station",
+      "orderWestToEast": 3,
+      "lat": 35.154334,
+      "lng": 126.901319,
+      "recommendedScenarioId": "subway-02",
+      "descriptionKo": "활기찬 전통시장 양동시장으로 바로 갈 수 있는 역이에요.",
+      "descriptionEn": "Station directly connected to lively Yangdong Traditional Market.",
+      "source": "광주교통공사 도시철도 1호선 역 정보 / WGS84 대표 좌표",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "station-geumnam4",
+      "placeId": "subway-geumnam4",
+      "stationCode": "105",
+      "name": "금남로4가",
+      "officialName": "금남로4가역",
+      "nameEn": "Geumnamno 4-ga Station",
+      "orderWestToEast": 4,
+      "lat": 35.150792,
+      "lng": 126.914448,
+      "recommendedScenarioId": "subway-02",
+      "descriptionKo": "충장로와 금남로 쇼핑 거리가 가까운 도심 역이에요.",
+      "descriptionEn": "Downtown station close to Chungjangno and Geumnamno.",
+      "source": "광주교통공사 도시철도 1호선 역 정보 / WGS84 대표 좌표",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "station-culture",
+      "placeId": "subway-culture",
+      "stationCode": "104",
+      "name": "문화전당",
+      "officialName": "문화전당(구도청)역",
+      "nameEn": "Culture Complex Station",
+      "orderWestToEast": 5,
+      "lat": 35.146434,
+      "lng": 126.920004,
+      "recommendedScenarioId": "subway-01",
+      "descriptionKo": "국립아시아문화전당과 5·18민주광장이 있는 역이에요.",
+      "descriptionEn": "Station for the Asia Culture Center and May 18 Democracy Square.",
+      "source": "광주교통공사 도시철도 1호선 역 정보 / WGS84 대표 좌표",
+      "asOf": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "source": "TOPIK I (1~2급) 기초 어휘 및 국립국어원 표준발음법 기준 정리",
+    "asOf": "2026-12-18"
+  },
+  "zones": {
+    "usquare": [
+      {
+        "id": "w-pyo",
+        "word": "표",
+        "emoji": "🎫",
+        "meaningKo": "버스를 탈 때 필요한 티켓",
+        "meaningEn": "ticket",
+        "romanization": "pyo",
+        "actualPronunciation": "표",
+        "pronunciationNoteKo": "표기와 발음이 같아요. 입술을 붙였다가 세게 터뜨리며 발음해요.",
+        "pronunciationNoteEn": "Pronounced as written. Release the lips with a strong puff of air.",
+        "tilePool": {
+          "consonants": ["ㅍ", "ㅂ", "ㅁ", "ㄱ", "ㅅ"],
+          "vowels": ["ㅛ", "ㅗ", "ㅓ", "ㅏ", "ㅣ"]
+        }
+      },
+      {
+        "id": "w-eodi",
+        "word": "어디",
+        "emoji": "📍",
+        "meaningKo": "장소를 물을 때 쓰는 말",
+        "meaningEn": "where",
+        "romanization": "eo-di",
+        "actualPronunciation": "어디",
+        "pronunciationNoteKo": "표기와 발음이 같아요. '어'는 입을 자연스럽게 벌리고, '디'는 혀끝을 윗잇몸에 대요.",
+        "pronunciationNoteEn": "Pronounced as written. Relax the jaw for '어' and tap the alveolar ridge for 'ㄷ'.",
+        "tilePool": {
+          "consonants": ["ㅇ", "ㄷ", "ㄴ", "ㅁ", "ㅅ"],
+          "vowels": ["ㅓ", "ㅣ", "ㅏ", "ㅗ", "ㅜ"]
+        }
+      },
+      {
+        "id": "w-eolma",
+        "word": "얼마",
+        "emoji": "💰",
+        "meaningKo": "가격을 물을 때 쓰는 말",
+        "meaningEn": "how much",
+        "romanization": "eol-ma",
+        "actualPronunciation": "얼마",
+        "pronunciationNoteKo": "'얼'에는 받침 'ㄹ'이 있어요. 혀끝을 입천장 앞쪽에 가볍게 대세요.",
+        "pronunciationNoteEn": "'얼' has the final consonant ㄹ. Lightly touch the roof of your mouth with your tongue tip.",
+        "tilePool": {
+          "consonants": ["ㅇ", "ㄹ", "ㅁ", "ㄴ", "ㅂ"],
+          "vowels": ["ㅓ", "ㅏ", "ㅗ", "ㅜ", "ㅣ"]
+        }
+      },
+      {
+        "id": "w-chulbal",
+        "word": "출발",
+        "emoji": "🚌",
+        "meaningKo": "버스가 떠나기 시작함",
+        "meaningEn": "departure",
+        "romanization": "chul-bal",
+        "actualPronunciation": "출발",
+        "pronunciationNoteKo": "두 글자 모두 받침 'ㄹ'이 있어요. '출'은 입술을 둥글게 모아요.",
+        "pronunciationNoteEn": "Both syllables end with ㄹ. Round your lips for '출'.",
+        "tilePool": {
+          "consonants": ["ㅊ", "ㄹ", "ㅂ", "ㅈ", "ㅁ"],
+          "vowels": ["ㅜ", "ㅏ", "ㅗ", "ㅓ", "ㅡ"]
+        }
+      }
+    ],
+    "subway": [
+      {
+        "id": "w-yeok",
+        "word": "역",
+        "emoji": "🚇",
+        "meaningKo": "지하철이나 기차가 서는 곳",
+        "meaningEn": "station",
+        "romanization": "yeok",
+        "actualPronunciation": "역",
+        "pronunciationNoteKo": "받침 'ㄱ'은 소리를 터뜨리지 않고 목 뒤에서 살짝 막으며 끝내요.",
+        "pronunciationNoteEn": "End final ㄱ cleanly without releasing air.",
+        "tilePool": {
+          "consonants": ["ㅇ", "ㄱ", "ㄴ", "ㅁ", "ㅅ"],
+          "vowels": ["ㅕ", "ㅓ", "ㅑ", "ㅏ", "ㅗ"]
+        }
+      },
+      {
+        "id": "w-chulgu",
+        "word": "출구",
+        "emoji": "🚪",
+        "meaningKo": "밖으로 나가는 문",
+        "meaningEn": "exit",
+        "romanization": "chul-gu",
+        "actualPronunciation": "출구",
+        "pronunciationNoteKo": "'출'의 받침 'ㄹ' 뒤에 '구'가 이어져요. 두 글자 모두 입술을 둥글게 모아요.",
+        "pronunciationNoteEn": "Keep your lips rounded for both ㅜ vowels in 출구.",
+        "tilePool": {
+          "consonants": ["ㅊ", "ㄹ", "ㄱ", "ㅈ", "ㅂ"],
+          "vowels": ["ㅜ", "ㅗ", "ㅏ", "ㅓ", "ㅣ"]
+        }
+      },
+      {
+        "id": "w-hwanseung",
+        "word": "환승",
+        "emoji": "🔄",
+        "meaningKo": "다른 노선이나 버스로 갈아탐",
+        "meaningEn": "transfer",
+        "romanization": "hwan-seung",
+        "actualPronunciation": "환승",
+        "pronunciationNoteKo": "'환'은 복합 모음 'ㅘ'(ㅗ+ㅏ)와 받침 'ㄴ'을 사용해요.",
+        "pronunciationNoteEn": "'환' uses the combined vowel ㅘ and final consonant ㄴ.",
+        "tilePool": {
+          "consonants": ["ㅎ", "ㄴ", "ㅅ", "ㅇ", "ㅁ"],
+          "vowels": ["ㅘ", "ㅡ", "ㅏ", "ㅗ", "ㅓ"]
+        }
+      },
+      {
+        "id": "w-chungjeon",
+        "word": "충전",
+        "emoji": "💳",
+        "meaningKo": "교통카드에 돈을 채워 넣음",
+        "meaningEn": "recharge / top-up",
+        "romanization": "chung-jeon",
+        "actualPronunciation": "충전",
+        "pronunciationNoteKo": "'충'은 받침 'ㅇ'(코소리), '전'은 받침 'ㄴ'(혀끝을 윗잇몸에)으로 구분해요.",
+        "pronunciationNoteEn": "Contrast nasal ㅇ (ng) in 충 with alveolar ㄴ (n) in 전.",
+        "tilePool": {
+          "consonants": ["ㅊ", "ㅇ", "ㅈ", "ㄴ", "ㅁ"],
+          "vowels": ["ㅜ", "ㅓ", "ㅗ", "ㅏ", "ㅣ"]
+        }
+      }
+    ]
+  },
+  "reviewExtras": {
+    "usquare": [
+      {
+        "id": "r-pyeondo",
+        "word": "편도",
+        "emoji": "➡️",
+        "meaningKo": "가는 표만 사는 것",
+        "meaningEn": "one-way",
+        "romanization": "pyeon-do",
+        "actualPronunciation": "편도",
+        "pronunciationNoteKo": "'편'의 ㅍ은 세게 공기를 내보내고, 받침 ㄴ으로 마무리해요.",
+        "pronunciationNoteEn": "Aspirate ㅍ strongly and close with ㄴ."
+      },
+      {
+        "id": "r-myeotsi",
+        "word": "몇 시",
+        "emoji": "🕒",
+        "meaningKo": "시간을 물을 때",
+        "meaningEn": "what time",
+        "romanization": "myeot si",
+        "actualPronunciation": "멷씨",
+        "pronunciationNoteKo": "받침 'ㅊ'이 [ㄷ]으로 바뀌고 뒤의 'ㅅ'이 [ㅆ]으로 세게 소리나요! (몇 시 → [멷씨])",
+        "pronunciationNoteEn": "Final ㅊ sounds like [t], causing ㅅ to tense into [ss]: [멷씨]."
+      },
+      {
+        "id": "r-seunggangjang",
+        "word": "승강장",
+        "emoji": "🚏",
+        "meaningKo": "버스를 타는 곳(홈)",
+        "meaningEn": "boarding platform",
+        "romanization": "seung-gang-jang",
+        "actualPronunciation": "승강장",
+        "pronunciationNoteKo": "세 글자 모두 받침 'ㅇ'(ng)이 들어가는 리듬감 있는 단어예요.",
+        "pronunciationNoteEn": "All three syllables end with the nasal sound ㅇ (ng)."
+      }
+    ],
+    "subway": [
+      {
+        "id": "r-gyotongkadeu",
+        "word": "교통카드",
+        "emoji": "💳",
+        "meaningKo": "버스·지하철을 타는 카드",
+        "meaningEn": "transit card",
+        "romanization": "gyo-tong-ka-deu",
+        "actualPronunciation": "교통카드",
+        "pronunciationNoteKo": "'교'와 '통'은 입술을 동그랗게, '드'의 'ㅡ'는 입꼬리를 옆으로 당겨요.",
+        "pronunciationNoteEn": "Round lips for 교/통, and spread lips flat for ㅡ in 드."
+      },
+      {
+        "id": "r-eotteoke",
+        "word": "어떻게",
+        "emoji": "❓",
+        "meaningKo": "방법을 물을 때",
+        "meaningEn": "how",
+        "romanization": "eo-tteo-ke",
+        "actualPronunciation": "어떠케",
+        "pronunciationNoteKo": "받침 'ㅎ'과 뒤의 'ㄱ'이 합쳐져 거센소리 [ㅋ]으로 발음돼요! (어떻게 → [어떠케])",
+        "pronunciationNoteEn": "Final ㅎ merges with ㄱ into aspirated [k]: [어떠케]."
+      },
+      {
+        "id": "r-daeum",
+        "word": "다음",
+        "emoji": "⏭️",
+        "meaningKo": "이번 것 바로 뒤",
+        "meaningEn": "next",
+        "romanization": "da-eum",
+        "actualPronunciation": "다음",
+        "pronunciationNoteKo": "'음'은 입을 옆으로 당긴 'ㅡ'에서 두 입술을 다물어 받침 'ㅁ'을 만들어요.",
+        "pronunciationNoteEn": "Start with flat lips for ㅡ and close both lips for final ㅁ."
+      }
+    ]
+  }
+}

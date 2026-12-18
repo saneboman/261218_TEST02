@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "source": "한국어 표준발음 조음 음성학 기초 도식화 파라미터 (교육용 단순화 모델)",
+    "asOf": "2026-12-18",
+    "disclaimerKo": "입모양 그림은 이해를 돕기 위해 단순화한 도식이며, 실제 발음 교육 자료를 대체하지 않습니다.",
+    "disclaimerEn": "Mouth diagrams are simplified illustrations and do not replace formal pronunciation training."
+  },
+  "default": {
+    "side": {
+      "tongueTipX": 52,
+      "tongueTipY": 72,
+      "tongueBodyX": 66,
+      "tongueBodyY": 68,
+      "jawOpen": 14,
+      "lipProtrude": 2,
+      "nasal": false,
+      "aspirated": false,
+      "tense": false
+    },
+    "front": {
+      "width": 32,
+      "height": 12,
+      "round": 0.25,
+      "teethVisible": true
+    },
+    "tipKo": "입에 힘을 빼고 편안하게 발음해 보세요.",
+    "tipEn": "Relax your mouth and pronounce naturally."
+  },
+  "phonemes": {
+    "ㄱ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 58, "tongueTipY": 76, "tongueBodyX": 78, "tongueBodyY": 44, "jawOpen": 12, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 10, "round": 0.2, "teethVisible": true },
+      "tipKo": "혀 뒤쪽을 입천장 뒤(연구개)에 붙였다가 가볍게 떼세요.",
+      "tipEn": "Raise the back of the tongue to the soft palate and release gently."
+    },
+    "ㄲ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 58, "tongueTipY": 76, "tongueBodyX": 80, "tongueBodyY": 42, "jawOpen": 10, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": true },
+      "front": { "width": 28, "height": 8, "round": 0.15, "teethVisible": true },
+      "tipKo": "목에 힘을 주고 혀 뒤쪽을 단단히 붙였다가 끊어지듯 떼세요.",
+      "tipEn": "Tense the throat and release the back of the tongue sharply without puffing air."
+    },
+    "ㄴ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 38, "tongueTipY": 48, "tongueBodyX": 58, "tongueBodyY": 66, "jawOpen": 10, "lipProtrude": 0, "nasal": true, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 9, "round": 0.2, "teethVisible": true },
+      "tipKo": "혀끝을 윗니 뒤 잇몸에 대고 코로 소리를 내보내세요.",
+      "tipEn": "Touch the tongue tip behind the upper teeth and let sound pass through the nose."
+    },
+    "ㄷ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 38, "tongueTipY": 47, "tongueBodyX": 58, "tongueBodyY": 66, "jawOpen": 10, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 9, "round": 0.2, "teethVisible": true },
+      "tipKo": "혀끝을 윗잇몸에 붙였다가 부드럽게 떼세요.",
+      "tipEn": "Touch the tongue tip to the upper gum ridge and release smoothly."
+    },
+    "ㄸ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 37, "tongueTipY": 46, "tongueBodyX": 58, "tongueBodyY": 65, "jawOpen": 8, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": true },
+      "front": { "width": 28, "height": 8, "round": 0.15, "teethVisible": true },
+      "tipKo": "혀끝에 힘을 주어 윗잇몸에 눌렀다가 강하게 떼세요.",
+      "tipEn": "Press the tongue tip firmly against the upper gum ridge and release tensely."
+    },
+    "ㄹ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 43, "tongueTipY": 49, "tongueBodyX": 62, "tongueBodyY": 62, "jawOpen": 12, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 11, "round": 0.2, "teethVisible": true },
+      "tipKo": "혀끝을 입천장 앞쪽에 가볍게 한 번 튕기듯(받침은 대고) 발음해요.",
+      "tipEn": "Lightly tap the alveolar ridge (or hold it there for final ㄹ)."
+    },
+    "ㅁ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 52, "tongueTipY": 72, "tongueBodyX": 66, "tongueBodyY": 68, "jawOpen": 2, "lipProtrude": 2, "nasal": true, "aspirated": false, "tense": false },
+      "front": { "width": 32, "height": 3, "round": 0.1, "teethVisible": false },
+      "tipKo": "윗입술과 아랫입술을 가볍게 다물고 코로 소리를 내세요.",
+      "tipEn": "Close both lips gently and hum through the nose."
+    },
+    "ㅂ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 52, "tongueTipY": 72, "tongueBodyX": 66, "tongueBodyY": 68, "jawOpen": 3, "lipProtrude": 2, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 31, "height": 4, "round": 0.15, "teethVisible": false },
+      "tipKo": "두 입술을 붙였다가 자연스럽게 떼며 발음해요.",
+      "tipEn": "Close both lips and release smoothly."
+    },
+    "ㅃ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 52, "tongueTipY": 72, "tongueBodyX": 66, "tongueBodyY": 68, "jawOpen": 2, "lipProtrude": 2, "nasal": false, "aspirated": false, "tense": true },
+      "front": { "width": 30, "height": 3, "round": 0.1, "teethVisible": false },
+      "tipKo": "두 입술을 꽉 다물었다가 바람 없이 강하게 떼세요.",
+      "tipEn": "Press lips tightly and pop open without aspiration."
+    },
+    "ㅅ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 40, "tongueTipY": 54, "tongueBodyX": 58, "tongueBodyY": 62, "jawOpen": 8, "lipProtrude": 0, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 33, "height": 8, "round": 0.1, "teethVisible": true },
+      "tipKo": "혀끝을 윗잇몸 가까이 대고 좁은 틈으로 바람을 부드럽게 보내세요.",
+      "tipEn": "Bring the tongue close to the upper gum ridge and let soft air hiss through."
+    },
+    "ㅆ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 39, "tongueTipY": 52, "tongueBodyX": 58, "tongueBodyY": 60, "jawOpen": 7, "lipProtrude": 0, "nasal": false, "aspirated": true, "tense": true },
+      "front": { "width": 34, "height": 7, "round": 0.1, "teethVisible": true },
+      "tipKo": "혀끝에 힘을 주어 'ㅅ'보다 더 날카롭고 세게 바람을 내세요.",
+      "tipEn": "Make a sharper, tenser 's' sound than ㅅ."
+    },
+    "ㅇ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 58, "tongueTipY": 76, "tongueBodyX": 80, "tongueBodyY": 46, "jawOpen": 12, "lipProtrude": 0, "nasal": true, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 12, "round": 0.25, "teethVisible": true },
+      "tipKo": "초성 'ㅇ'은 소리가 없고, 받침 'ㅇ'은 혀 뒤를 올리고 코로 [ng] 소리를 내요.",
+      "tipEn": "Silent at the start of a syllable; pronounced like 'ng' through the nose at the end."
+    },
+    "ㅈ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 46, "tongueTipY": 48, "tongueBodyX": 60, "tongueBodyY": 54, "jawOpen": 10, "lipProtrude": 2, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 9, "round": 0.25, "teethVisible": true },
+      "tipKo": "혀 앞부분을 입천장 가운데에 붙였다가 부드럽게 떼세요.",
+      "tipEn": "Touch the front blade of the tongue to the hard palate and release gently."
+    },
+    "ㅉ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 46, "tongueTipY": 47, "tongueBodyX": 60, "tongueBodyY": 53, "jawOpen": 9, "lipProtrude": 2, "nasal": false, "aspirated": false, "tense": true },
+      "front": { "width": 29, "height": 8, "round": 0.2, "teethVisible": true },
+      "tipKo": "혀를 입천장에 힘주어 붙였다가 세게 끊어 발음해요.",
+      "tipEn": "Press the tongue firmly against the hard palate and release tensely."
+    },
+    "ㅊ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 46, "tongueTipY": 49, "tongueBodyX": 60, "tongueBodyY": 55, "jawOpen": 11, "lipProtrude": 4, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 29, "height": 10, "round": 0.3, "teethVisible": true },
+      "tipKo": "'ㅈ' 위치에서 공기를 강하게 내보내며 발음해요.",
+      "tipEn": "Same tongue position as ㅈ, but release with a strong puff of air."
+    },
+    "ㅋ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 58, "tongueTipY": 76, "tongueBodyX": 78, "tongueBodyY": 44, "jawOpen": 14, "lipProtrude": 0, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 31, "height": 12, "round": 0.2, "teethVisible": true },
+      "tipKo": "'ㄱ' 위치에서 공기를 세게 터뜨리며 발음해요.",
+      "tipEn": "Same tongue position as ㄱ, with a strong burst of air."
+    },
+    "ㅌ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 38, "tongueTipY": 47, "tongueBodyX": 58, "tongueBodyY": 66, "jawOpen": 12, "lipProtrude": 0, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 31, "height": 11, "round": 0.2, "teethVisible": true },
+      "tipKo": "'ㄷ' 위치에서 공기를 세게 내보내며 발음해요.",
+      "tipEn": "Same tongue position as ㄷ, with strong aspiration."
+    },
+    "ㅍ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 52, "tongueTipY": 72, "tongueBodyX": 66, "tongueBodyY": 68, "jawOpen": 6, "lipProtrude": 3, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 31, "height": 6, "round": 0.2, "teethVisible": false },
+      "tipKo": "두 입술을 붙였다가 공기를 강하게 터뜨리며 발음해요.",
+      "tipEn": "Close both lips and release with a strong puff of air."
+    },
+    "ㅎ": {
+      "category": "consonant",
+      "side": { "tongueTipX": 54, "tongueTipY": 74, "tongueBodyX": 70, "tongueBodyY": 70, "jawOpen": 16, "lipProtrude": 0, "nasal": false, "aspirated": true, "tense": false },
+      "front": { "width": 32, "height": 14, "round": 0.25, "teethVisible": true },
+      "tipKo": "목 안쪽에서 숨결을 부드럽게 내쉬며 발음해요.",
+      "tipEn": "Breathe out gently from the throat like English 'h'."
+    },
+    "ㅏ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 52, "tongueTipY": 80, "tongueBodyX": 66, "tongueBodyY": 78, "jawOpen": 26, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 34, "height": 24, "round": 0.25, "teethVisible": true },
+      "tipKo": "입을 아래로 크게 벌리고 혀를 낮추세요.",
+      "tipEn": "Open your mouth wide vertically and keep the tongue low."
+    },
+    "ㅐ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 44, "tongueTipY": 74, "tongueBodyX": 56, "tongueBodyY": 70, "jawOpen": 20, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 38, "height": 18, "round": 0.15, "teethVisible": true },
+      "tipKo": "입을 옆으로 벌리고 아래로 적당히 여세요.",
+      "tipEn": "Spread your lips slightly and open moderately wide."
+    },
+    "ㅑ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 46, "tongueTipY": 76, "tongueBodyX": 62, "tongueBodyY": 72, "jawOpen": 24, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 34, "height": 22, "round": 0.2, "teethVisible": true },
+      "tipKo": "'ㅣ'에서 빠르게 'ㅏ'로 입을 크게 벌리며 소리 내요.",
+      "tipEn": "Glide quickly from 'i' into wide open 'a'."
+    },
+    "ㅒ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 44, "tongueTipY": 72, "tongueBodyX": 56, "tongueBodyY": 68, "jawOpen": 18, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 37, "height": 17, "round": 0.15, "teethVisible": true },
+      "tipKo": "'ㅣ'에서 빠르게 'ㅐ'로 이어서 발음해요.",
+      "tipEn": "Glide quickly from 'i' into 'ae'."
+    },
+    "ㅓ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 56, "tongueTipY": 74, "tongueBodyX": 74, "tongueBodyY": 68, "jawOpen": 20, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 31, "height": 19, "round": 0.3, "teethVisible": true },
+      "tipKo": "입술을 둥글게 말지 말고 턱을 자연스럽게 내려요.",
+      "tipEn": "Drop the jaw naturally without rounding your lips."
+    },
+    "ㅔ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 44, "tongueTipY": 68, "tongueBodyX": 56, "tongueBodyY": 64, "jawOpen": 16, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 38, "height": 14, "round": 0.12, "teethVisible": true },
+      "tipKo": "입꼬리를 옆으로 살짝 당기고 중간 정도로 벌리세요.",
+      "tipEn": "Spread lips gently to the sides and open halfway."
+    },
+    "ㅕ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 52, "tongueTipY": 70, "tongueBodyX": 70, "tongueBodyY": 64, "jawOpen": 18, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 31, "height": 17, "round": 0.28, "teethVisible": true },
+      "tipKo": "'ㅣ'에서 빠르게 'ㅓ'로 이어서 발음해요.",
+      "tipEn": "Glide quickly from 'i' into relaxed 'eo'."
+    },
+    "ㅖ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 43, "tongueTipY": 66, "tongueBodyX": 55, "tongueBodyY": 62, "jawOpen": 14, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 38, "height": 13, "round": 0.12, "teethVisible": true },
+      "tipKo": "'ㅣ'에서 빠르게 'ㅔ'로 이어서 발음해요.",
+      "tipEn": "Glide quickly from 'i' into 'e'."
+    },
+    "ㅗ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 58, "tongueTipY": 72, "tongueBodyX": 76, "tongueBodyY": 60, "jawOpen": 12, "lipProtrude": 15, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 21, "height": 16, "round": 0.9, "teethVisible": false },
+      "tipKo": "입술을 동그랗게 앞으로 모아 주세요.",
+      "tipEn": "Round your lips into a small circle and push them forward."
+    },
+    "ㅘ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 54, "tongueTipY": 76, "tongueBodyX": 70, "tongueBodyY": 70, "jawOpen": 20, "lipProtrude": 10, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 27, "height": 20, "round": 0.6, "teethVisible": true },
+      "tipKo": "동그란 'ㅗ' 입모양에서 입을 크게 벌려 'ㅏ'로 바꾸세요.",
+      "tipEn": "Start with rounded 'o' and quickly open wide to 'a'."
+    },
+    "ㅙ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 48, "tongueTipY": 72, "tongueBodyX": 62, "tongueBodyY": 68, "jawOpen": 18, "lipProtrude": 8, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 30, "height": 16, "round": 0.5, "teethVisible": true },
+      "tipKo": "'ㅗ'에서 빠르게 'ㅐ'로 이어서 발음해요.",
+      "tipEn": "Glide quickly from 'o' into 'ae'."
+    },
+    "ㅚ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 48, "tongueTipY": 68, "tongueBodyX": 62, "tongueBodyY": 64, "jawOpen": 14, "lipProtrude": 10, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 26, "height": 14, "round": 0.6, "teethVisible": false },
+      "tipKo": "'ㅗ' 입모양에서 'ㅔ'처럼 부드럽게 펴며 발음해요.",
+      "tipEn": "Start rounded like 'o' and glide into 'e'."
+    },
+    "ㅛ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 54, "tongueTipY": 70, "tongueBodyX": 74, "tongueBodyY": 58, "jawOpen": 12, "lipProtrude": 15, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 21, "height": 15, "round": 0.88, "teethVisible": false },
+      "tipKo": "'ㅣ'에서 입술을 동그랗게 모아 'ㅗ'로 넘어가세요.",
+      "tipEn": "Glide quickly from 'i' into rounded 'o'."
+    },
+    "ㅜ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 60, "tongueTipY": 68, "tongueBodyX": 78, "tongueBodyY": 54, "jawOpen": 9, "lipProtrude": 18, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 18, "height": 12, "round": 0.95, "teethVisible": false },
+      "tipKo": "'ㅗ'보다 입술을 더 작고 동그랗게 앞으로 내미세요.",
+      "tipEn": "Pucker lips tightly into a small circle, smaller than 'o'."
+    },
+    "ㅝ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 56, "tongueTipY": 72, "tongueBodyX": 74, "tongueBodyY": 64, "jawOpen": 16, "lipProtrude": 10, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 25, "height": 16, "round": 0.55, "teethVisible": true },
+      "tipKo": "작게 모은 'ㅜ'에서 턱을 내리며 'ㅓ'로 이어 주세요.",
+      "tipEn": "Glide from rounded 'u' into relaxed 'eo'."
+    },
+    "ㅞ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 48, "tongueTipY": 68, "tongueBodyX": 62, "tongueBodyY": 62, "jawOpen": 14, "lipProtrude": 9, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 28, "height": 13, "round": 0.45, "teethVisible": true },
+      "tipKo": "'ㅜ'에서 빠르게 'ㅔ'로 이어서 발음해요.",
+      "tipEn": "Glide quickly from 'u' into 'e'."
+    },
+    "ㅟ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 44, "tongueTipY": 62, "tongueBodyX": 58, "tongueBodyY": 56, "jawOpen": 10, "lipProtrude": 10, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 26, "height": 10, "round": 0.55, "teethVisible": false },
+      "tipKo": "'ㅜ'에서 입꼬리를 옆으로 당기며 'ㅣ'로 바꿔 주세요.",
+      "tipEn": "Start rounded like 'u' and spread into 'i'."
+    },
+    "ㅠ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 56, "tongueTipY": 66, "tongueBodyX": 76, "tongueBodyY": 54, "jawOpen": 9, "lipProtrude": 17, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 19, "height": 12, "round": 0.92, "teethVisible": false },
+      "tipKo": "'ㅣ'에서 입술을 앞으로 쭉 내밀며 'ㅜ'로 이어 주세요.",
+      "tipEn": "Glide quickly from 'i' into tightly rounded 'u'."
+    },
+    "ㅡ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 56, "tongueTipY": 66, "tongueBodyX": 72, "tongueBodyY": 56, "jawOpen": 7, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 44, "height": 7, "round": 0.05, "teethVisible": true },
+      "tipKo": "입술을 둥글게 하지 말고 양옆으로 길게 당기세요.",
+      "tipEn": "Pull your lips wide to the sides without rounding them."
+    },
+    "ㅢ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 48, "tongueTipY": 64, "tongueBodyX": 62, "tongueBodyY": 56, "jawOpen": 8, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 44, "height": 8, "round": 0.05, "teethVisible": true },
+      "tipKo": "'ㅡ'에서 빠르게 'ㅣ'로 이어서 발음해요.",
+      "tipEn": "Glide smoothly from flat 'eu' into 'i'."
+    },
+    "ㅣ": {
+      "category": "vowel",
+      "side": { "tongueTipX": 42, "tongueTipY": 60, "tongueBodyX": 52, "tongueBodyY": 54, "jawOpen": 8, "lipProtrude": 0, "nasal": false, "aspirated": false, "tense": false },
+      "front": { "width": 43, "height": 9, "round": 0.05, "teethVisible": true },
+      "tipKo": "웃듯이 입꼬리를 양옆으로 당기고 혀를 앞쪽으로 높이세요.",
+      "tipEn": "Smile wide and raise the front of the tongue high."
+    }
+  }
+}

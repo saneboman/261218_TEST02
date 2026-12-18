@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>광주 한국어 탐험 · Gwangju Korean Quest</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 상단 헤더 -->
+    <header class="app-header">
+      <div class="header-brand">
+        <button id="btn-home" class="brand-btn" type="button" aria-label="지도로 돌아가기 / Back to map">
+          <span class="brand-badge" aria-hidden="true">🗺️</span>
+          <span class="brand-titles">
+            <strong class="brand-ko">광주 한국어 탐험</strong>
+            <span class="brand-en">Gwangju Korean Quest · TOPIK I</span>
+          </span>
+        </button>
+      </div>
+      <div class="header-stats" id="header-stats" aria-label="학습 진행도">
+        <div class="stat-pill" title="획득한 별 / Stars earned">
+          <span aria-hidden="true">⭐</span>
+          <span id="stat-stars">0</span>
+        </div>
+        <div class="stat-pill" title="완료한 미션 / Completed missions">
+          <span aria-hidden="true">💬</span>
+          <span id="stat-missions">0</span>
+        </div>
+        <div class="stat-pill" title="배운 단어 / Words learned">
+          <span aria-hidden="true">🔤</span>
+          <span id="stat-words">0</span>
+        </div>
+        <button id="btn-reset" class="icon-text-btn" type="button" aria-label="처음부터 다시 / Reset progress">
+          ↺ <span class="hide-xs">처음부터</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Web Speech API 미지원 안내 배너 (필요 시 표시) -->
+    <div id="speech-warning" class="speech-warning hidden" role="status" aria-live="polite">
+      🔇 이 브라우저는 한국어 음성 읽기(Web Speech API)를 지원하지 않아 글자와 입모양 그림으로 학습을 진행합니다.
+      <span class="en-inline">Speech synthesis is unavailable in this browser; text and visual guides remain active.</span>
+    </div>
+
+    <!-- 메인 화면 컨테이너 (한 화면에 할 일은 하나) -->
+    <main class="app-main" id="app-main">
+      <!-- 1. 지도(홈) 뷰 -->
+      <section id="view-map" class="view view-active" aria-label="광주 탐험 지도">
+        <div class="map-top-bar">
+          <div class="map-guide-text">
+            <p class="guide-ko">장소나 지하철역을 눌러 한국어 미션을 시작해 보세요!</p>
+            <p class="guide-en">Tap an open place or subway station to start a Korean mission.</p>
+          </div>
+          <div id="next-unlock-chip" class="unlock-chip" aria-live="polite"></div>
+        </div>
+
+        <div class="map-stage" id="map-stage">
+          <div id="map-svg-host" class="map-svg-host" aria-label="광주 단순화 도식 지도"></div>
+
+          <!-- 지도 확대/축소 컨트롤 -->
+          <div class="map-controls" role="group" aria-label="지도 확대 축소">
+            <button id="btn-zoom-in" class="map-ctrl-btn" type="button" aria-label="지도 확대 / Zoom in">+</button>
+            <button id="btn-zoom-out" class="map-ctrl-btn" type="button" aria-label="지도 축소 / Zoom out">−</button>
+            <button id="btn-zoom-reset" class="map-ctrl-btn map-ctrl-reset" type="button" aria-label="지도 초기화 / Reset view">맞춤</button>
+          </div>
+
+          <!-- 지도 범례 -->
+          <div class="map-legend" aria-label="지도 범례">
+            <span class="legend-item"><span class="dot dot-terminal"></span> 유·스퀘어</span>
+            <span class="legend-item"><span class="dot dot-subway"></span> 지하철 1호선</span>
+            <span class="legend-item"><span class="dot dot-locked"></span> 곧 열려요 🔒</span>
+          </div>
+        </div>
+
+        <!-- 하단 장소 카드 (Bottom Sheet) -->
+        <div id="place-card-backdrop" class="sheet-backdrop hidden"></div>
+        <aside id="place-card" class="place-sheet hidden" aria-live="polite" aria-label="장소 정보 카드">
+          <button id="btn-close-card" class="sheet-close" type="button" aria-label="닫기 / Close">✕</button>
+          <div id="place-card-content"></div>
+        </aside>
+      </section>
+
+      <!-- 2. 학습 미션 모드 뷰 (한글 자모 조립) -->
+      <section id="view-learning" class="view hidden" aria-label="핵심 단어 자모 조립 학습">
+        <div id="learning-container" class="panel-container"></div>
+      </section>
+
+      <!-- 3. NPC 대화 미션 뷰 -->
+      <section id="view-dialogue" class="view hidden" aria-label="NPC 대화 미션">
+        <div id="dialogue-container" class="panel-container"></div>
+      </section>
+
+      <!-- 4. 결과 및 단어 복습 뷰 -->
+      <section id="view-result" class="view hidden" aria-label="미션 결과 및 새 단어 복습">
+        <div id="result-container" class="panel-container"></div>
+      </section>
+    </main>
+
+    <!-- 발음 팝업 모달 (입모양 SVG + 3회 반복 재생) -->
+    <div id="pronunciation-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pron-modal-title">
+      <div class="modal-card pron-card" id="pronunciation-modal-body"></div>
+    </div>
+
+    <!-- 새 장소 해금 연출 모달 -->
+    <div id="unlock-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="unlock-modal-title">
+      <div class="modal-card unlock-card" id="unlock-modal-body"></div>
+    </div>
+
+    <!-- 초기화 확인 모달 -->
+    <div id="reset-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
+      <div class="modal-card confirm-card">
+        <h2 id="reset-modal-title">처음부터 다시 시작할까요?</h2>
+        <p class="sub-en">Reset all stars, completed missions, and unlocked places?</p>
+        <div class="modal-actions">
+          <button id="btn-cancel-reset" class="btn btn-secondary" type="button">취소 / Cancel</button>
+          <button id="btn-confirm-reset" class="btn btn-danger" type="button">초기화 / Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
